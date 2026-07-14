@@ -1,0 +1,11 @@
+Software Required
+-----------------
+EMU8086 Emulator
+
+Operating System
+----------------
+Windows 7/8/10/11
+
+Language
+--------
+8086 Assembly Language

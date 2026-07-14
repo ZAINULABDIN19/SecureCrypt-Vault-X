@@ -1,0 +1,16 @@
+# EMU8086 generated files
+*.exe
+*.obj
+*.bak
+*.tmp
+*.lst
+*.map
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
